@@ -1,0 +1,415 @@
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background-color: #000;
+  color: white;
+}
+
+header {
+  background-color: #e62429;
+  text-align: center;
+  padding: 10px 20px;
+  box-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 28px;
+  color: #fff;
+  text-shadow: 0 0 10px rgba(255, 0, 0, 0.7);
+}
+
+nav {
+  background-color: #111;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #ff4d4d;
+  text-shadow: 0 0 5px rgba(255, 0, 0, 0.6);
+}
+
+.banner {
+  background-image: url('50.jpeg');
+  height: 580px;
+  background-size: cover;
+  background-position: center;
+  box-shadow: inset 0 0 80px rgba(230, 36, 41, 0.3);
+}
+
+.content {
+  text-align: center;
+  padding: 40px;
+}
+
+.movie-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.movie-card {
+  background-color: #111;
+  width: 250px;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 15px rgba(230, 36, 41, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.movie-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(255, 0, 0, 0.8);
+}
+
+.movie-card img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+};
+
+.movie-card h3 {
+  margin: 10px;
+  color: #e62429;
+  font-size: 18px;
+  text-shadow: 0 0 5px rgba(255, 0, 0, 0.6);
+}
+
+.movie-card p {
+  margin: 0 10px 15px;
+  color: #ccc;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 200px;
+  background-color: #1c1c1c;
+  padding: 20px 0;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar li {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.sidebar li.active,
+.sidebar li:hover {
+  background-color: #e60000;
+  box-shadow: inset 0 0 10px rgba(255, 0, 0, 0.5);
+}
+
+.sidebar img {
+  width: 40px;
+  height: 40px;
+  margin-right: 10px;
+  border-radius: 5px;
+}
+
+.sidebar span {
+  font-size: 14px;
+}
+
+.main-content {
+  flex-grow: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px;
+  background: linear-gradient(to right, #3c0000, #0e0e0e);
+}
+
+.main-content .text {
+  max-width: 50%;
+}
+
+.main-content h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+  color: #fff;
+  text-shadow: 0 0 10px rgba(255, 0, 0, 0.6);
+}
+
+.main-content h1 .light {
+  color: #ccc;
+  font-weight: lighter;
+}
+
+.main-content p {
+  line-height: 1.6;
+  font-size: 16px;
+  color: #ccc;
+}
+
+.main-content .image img {
+  width: 350px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(230, 36, 41, 0.4);
+}
+
+.characters-section {
+  display: flex;
+  padding: 40px;
+}
+
+.sidebar {
+  flex: 0 0 220px;
+  margin-right: 40px;
+  background-color: #0f0f0f;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 10px;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.sidebar li:hover {
+  background-color: #0a0a0a;
+  transform: scale(1.02);
+}
+
+.sidebar img {
+  width: 60px;
+  height: 60px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+.active {
+  background-color: #0f0f0f;
+  border: 2px solid red;
+}
+
+.spiderman-info {
+  flex: 1;
+  background-color: rgb(3, 3, 3);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.spiderman-info h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.spiderman-info p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.spiderman-info img {
+  width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 0 12px red;
+}
+.games-section {
+  padding: 40px;
+  background-color: #000000;
+  color: white;
+  text-align: center;
+}
+
+.game-card {
+  display: flex;
+  align-items: center;
+  background: #1a1a1a;
+  border-radius: 16px;
+  box-shadow: 0 0 15px rgba(255, 0, 0, 0.3);
+  padding: 20px;
+  margin: 30px auto;
+  max-width: 900px;
+}
+
+.game-card img {
+  width: 300px;
+  border-radius: 12px;
+  margin-right: 30px;
+}
+
+.game-info h3 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.game-info p {
+  font-size: 16px;
+  margin-bottom: 15px;
+  color: #ccc;
+}
+
+.game-info button {
+  background-color: #e62429;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.site-footer {
+  background-color: #111;
+  color: #fff;
+  padding: 40px 20px;
+  margin-top: 60px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: center;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-logo h2 {
+  color: #e62429;
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: #ccc;
+  margin: 0 10px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  color: white;
+}
+
+.footer-social a img {
+  width: 24px;
+  margin: 0 5px;
+  filter: brightness(0.8);
+  transition: 0.3s;
+}
+
+.footer-social a img:hover {
+  filter: brightness(1.2);
+}
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .main-content {
+    flex-direction: column;
+    padding: 30px;
+    text-align: center;
+  }
+
+  .main-content .text {
+    max-width: 100%;
+  }
+
+  .main-content .image img {
+    width: 80%;
+    margin-top: 20px;
+  }
+
+  .movie-grid {
+    gap: 20px;
+  }
+
+  .movie-card {
+    width: 90%;
+  }
+
+  .characters-section {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    margin: 0 0 30px;
+    display: flex;
+    overflow-x: auto;
+    gap: 20px;
+  }
+
+  .sidebar ul {
+    display: flex;
+    flex-direction: row;
+  }
+
+  .sidebar li {
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    min-width: 100px;
+  }
+
+  .spiderman-info {
+    width: 100%;
+  }
+
+  .game-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .game-card img {
+    margin: 0 0 20px 0;
+    width: 100%;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .footer-links {
+    margin-top: 10px;
+  }
+
+  .footer-social {
+    margin-top: 10px;
+  }
+}
